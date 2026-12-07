@@ -30,4 +30,5 @@ Get-FileHash -Algorithm SHA256 .\WaffleOS-Setup-x64.exe   # PowerShell
 - Asset names are evergreen (no version in the filename): every release ships the same names, so the links above always resolve to the latest release. Earlier releases keep their own assets under their own tags.
 - The version of a downloaded file is stamped inside it (Add/Remove Programs entry, DMG Info.plist) and listed per release in `SHA256SUMS`.
 - Assets are attached to releases by CI from the private build repo on every `v*` tag.
+- The resident tray app is currently **Windows-only**; macOS/Linux installs run the `waffle` CLI/daemon without a tray icon.
 - Questions or issues? Contact the maintainers (issues are disabled on this mirror repo).
